@@ -1,5 +1,5 @@
 {
-  "name": "mask-middle",
+  "name": "@kcs-koharu-coding-server/mask-middle",
   "version": "1.0.0",
   "description": "Mask the middle of a string while keeping its beginning and ending visible.",
   "type": "module",
@@ -36,10 +36,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Koharu81/mask-middle.git"
+    "url": "git+https://github.com/KCS-Koharu-Coding-Server/mask-middle.git"
   },
-  "homepage": "https://github.com/Koharu81/mask-middle#readme",
+  "homepage": "https://github.com/KCS-Koharu-Coding-Server/mask-middle#readme",
   "bugs": {
-    "url": "https://github.com/Koharu81/mask-middle/issues"
+    "url": "https://github.com/KCS-Koharu-Coding-Server/mask-middle/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
